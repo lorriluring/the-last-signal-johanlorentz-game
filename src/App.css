@@ -1,217 +1,301 @@
 main {
+  /* keep the game content readable without stretching too wide */
   max-width: 900px;
+  /* center the game in the available space */
   margin: 0 auto;
+  /* add breathing room around the interface */
   padding: 2rem;
 }
 
 h1 {
+  /* center the title for a clear focal point */
   text-align: center;
 
+  /* separate the title from the scene below */
   margin-bottom: 2rem;
 
+  /* use a pale cyan for the sci-fi visual theme */
   color: #7dd3fc;
 
+  /* create a soft neon glow around the title */
   text-shadow:
     0 0 8px rgba(125, 211, 252, 0.8),
     0 0 16px rgba(125, 211, 252, 0.4);
+  /* add slow flicker and glitch effects for atmosphere */
   animation:
     flicker 6s infinite,
     glitch 12s infinite;
 }
 
 .scene {
+  /* make the scene panel dark and slightly transparent */
   background: rgba(5, 10, 20, 0.75);
 
+  /* blur content behind the panel */
   backdrop-filter: blur(8px);
 
+  /* add a subtle cyan border */
   border: 1px solid rgba(125, 211, 252, 0.35);
 
+  /* add depth with inner and outer glow */
   box-shadow:
     inset 0 0 10px rgba(125, 211, 252, 0.05),
     0 0 15px rgba(125, 211, 252, 0.15);
 
+  /* soften the panel corners */
   border-radius: 8px;
 
+  /* give the scene content comfortable internal spacing */
   padding: 1.5rem;
 
+  /* separate scenes vertically */
   margin-bottom: 2rem;
 }
 
 .scene p:first-child {
+  /* separate the opening line from the rest of the scene */
   margin-bottom: 1rem;
 
+  /* highlight scene labels in cyan */
   color: #7dd3fc;
 
+  /* make the opening text glow slightly */
   text-shadow: 0 0 5px rgba(125, 211, 252, 0.5);
+  /* emphasize the opening scene label */
   font-weight: bold;
 }
 
 .terminal-header {
+  /* highlight terminal headings */
   color: #7dd3fc;
 
+  /* separate the header from the terminal content */
   border-bottom: 1px solid rgba(125, 211, 252, 0.3);
 
+  /* add space between the heading and border */
   padding-bottom: 0.5rem;
 
+  /* separate the header from the section below */
   margin-bottom: 1rem;
 
+  /* widen letters for a terminal-like appearance */
   letter-spacing: 2px;
 
+  /* give the terminal header intermittent flicker */
   animation: flicker 8s infinite;
 }
 .terminal-section {
+  /* separate terminal sections vertically */
   margin-bottom: 1rem;
 }
 .terminal-section p:first-child {
+  /* highlight the label at the start of each terminal section */
   color: #7dd3fc;
 }
 ]
 .hud-panel {
+  /* keep the HUD compact */
   max-width: 500px;
 
+  /* center the HUD and separate it from the content below */
   margin: 0 auto 2rem;
 
+  /* add breathing room inside the HUD */
   padding: 1rem;
 
+  /* align status information to the left */
   text-align: left;
 
+  /* make the HUD panel dark and slightly transparent */
   background: rgba(5, 10, 20, 0.75);
 
+  /* outline the HUD in cyan */
   border: 1px solid rgba(125, 211, 252, 0.35);
 
+  /* add subtle glow for depth */
   box-shadow:
     inset 0 0 10px rgba(125, 211, 252, 0.05),
     0 0 15px rgba(125, 211, 252, 0.15);
 }
 
 .hud-panel p {
+  /* make HUD text match the cyan interface theme */
   color: #7dd3fc;
 
+  /* keep HUD lines closely spaced */
   margin-bottom: 0.4rem;
 
+  /* improve terminal-style readability */
   letter-spacing: 1px;
 }
 
 .signal-status {
+  /* animate the signal status to feel unstable */
   animation: flicker 7s infinite;
 }
 button {
+  /* let the button span its container */
   display: block;
 
+  /* make the button easy to tap */
   width: 100%;
 
+  /* separate the button from preceding content */
   margin-top: 1rem;
 
+  /* create a large, comfortable click area */
   padding: 1rem;
 
+  /* give the button a clear indigo border */
   border: 2px solid #4f46e5;
 
+  /* soften the button corners */
   border-radius: 8px;
 
+  /* keep the background minimal */
   background: transparent;
 
+  /* make the button label clearly visible */
   color: white;
 
+  /* communicate that the button is interactive */
   cursor: pointer;
 
+  /* animate hover feedback smoothly */
   transition:
     background-color 0.2s ease,
     transform 0.2s ease;
 }
 
 button:hover {
+  /* fill the button to show hover state */
   background-color: #4f46e5;
 
+  /* lift the button slightly on hover */
   transform: translateY(-2px);
 }
 
 .inventory-panel {
+  /* make the inventory panel dark and slightly transparent */
   background: rgba(5, 10, 20, 0.75);
 
+  /* blur content behind the panel */
   backdrop-filter: blur(8px);
 
+  /* outline the inventory panel in cyan */
   border: 1px solid rgba(125, 211, 252, 0.35);
 
+  /* add subtle inner and outer glow */
   box-shadow:
     inset 0 0 10px rgba(125, 211, 252, 0.05),
     0 0 15px rgba(125, 211, 252, 0.15);
 
+  /* soften the panel corners */
   border-radius: 8px;
 
+  /* add comfortable internal spacing */
   padding: 1rem;
 
+  /* separate the inventory panel from following content */
   margin-bottom: 1rem;
 }
 
 .inventory-panel p {
+  /* keep inventory lines from crowding together */
   margin-bottom: 0.5rem;
 }
 
 .start-screen {
+  /* limit the intro width for comfortable reading */
   max-width: 700px;
 
+  /* place the start screen lower and center it */
   margin: 6rem auto;
 
+  /* center the opening-screen copy */
   text-align: center;
 }
 
 .subtitle {
+  /* use a bright blue to support the title */
   color: #60a5fa;
 
+  /* separate the subtitle from the intro */
   margin-bottom: 1rem;
 
+  /* make the subtitle slightly larger than body text */
   font-size: 1.1rem;
 }
 
 .intro-text {
+  /* create space before the actions below */
   margin-bottom: 2rem;
 
+  /* increase line spacing for easier reading */
   line-height: 1.8;
 }
 
 .ending-screen {
+  /* make the ending panel dark and slightly transparent */
   background: rgba(5, 10, 20, 0.75);
 
+  /* blur content behind the ending panel */
   backdrop-filter: blur(8px);
 
+  /* outline the ending panel in cyan */
   border: 1px solid rgba(125, 211, 252, 0.35);
 
+  /* add subtle glow for depth */
   box-shadow:
     inset 0 0 10px rgba(125, 211, 252, 0.05),
     0 0 15px rgba(125, 211, 252, 0.15);
 
+  /* soften the ending-panel corners */
   border-radius: 8px;
 
+  /* add compact internal spacing */
   padding: 1rem;
 
+  /* separate the ending panel from following content */
   margin-bottom: 1rem;
 }
 
 .ending-screen h2 {
+  /* give the ending heading a strong magenta accent */
   color: #ff00ff;
 
+  /* separate the heading from the ending text */
   margin-bottom: 1rem;
 }
 
 .signal-warning {
+  /* highlight the warning in cyan */
   color: #7dd3fc;
 
+  /* widen letters to emphasize urgency */
   letter-spacing: 4px;
 
+  /* separate the warning from nearby content */
   margin-bottom: 1rem;
 
+  /* keep the warning smaller than normal text */
   font-size: 0.8rem;
 
+  /* animate the warning with a slow flicker */
   animation: flicker 8s infinite;
 }
 body::before {
+  /* create an empty overlay for the scanline effect */
   content: "";
 
+  /* cover the whole viewport */
   position: fixed;
   inset: 0;
 
+  /* allow clicks to pass through the effect */
   pointer-events: none;
 
+  /* repeat faint horizontal lines across the screen */
   background: repeating-linear-gradient(
     to bottom,
     rgba(255, 255, 255, 0.015) 0px,
@@ -220,71 +304,91 @@ body::before {
     transparent 4px
   );
 
+  /* keep the scanlines above the interface */
   z-index: 1000;
 }
 footer {
+  /* center the footer text */
   text-align: center;
 
+  /* separate the footer from the game content */
   margin-top: 3rem;
 
+  /* add compact footer spacing */
   padding: 1rem;
 
+  /* divide the footer from the content above */
   border-top: 1px solid rgba(125, 211, 252, 0.2);
 
+  /* soften the footer text */
   color: rgba(125, 211, 252, 0.6);
 
+  /* keep the footer unobtrusive */
   font-size: 0.8rem;
 
+  /* add a terminal-like letter style */
   letter-spacing: 2px;
 }
 @keyframes flicker {
+  /* keep the element fully visible by default */
   0%,
   100% {
     opacity: 1;
   }
 
+  /* briefly dim for the first flicker */
   2% {
     opacity: 0.3;
   }
 
+  /* restore normal visibility immediately */
   3% {
     opacity: 1;
   }
 
+  /* create a weaker secondary flicker */
   8% {
     opacity: 0.7;
   }
 
+  /* return to full brightness */
   9% {
     opacity: 1;
   }
 
+  /* hold steady through most of the animation */
   70% {
     opacity: 1;
   }
 
+  /* create a later short dim */
   71% {
     opacity: 0.4;
   }
 
+  /* restore full brightness after the dim */
   72% {
     opacity: 1;
   }
 }
 @keyframes glitch {
+  /* keep the element centered during the normal state */
   0%,
   100% {
     transform: translateX(0);
   }
 
+  /* briefly shift left */
   1% {
     transform: translateX(-2px);
   }
 
+  /* briefly shift right */
   2% {
     transform: translateX(2px);
   }
 
+  /* settle back into position */
   3% {
     transform: translateX(0);
   }
@@ -292,10 +396,12 @@ footer {
 
 @media (max-width: 768px) {
   main {
+    /* reduce page padding on smaller screens */
     padding: 1rem;
   }
 
   button {
+    /* reduce button padding to fit narrow layouts */
     padding: 0.8rem;
   }
 }
