@@ -75,6 +75,7 @@ function App() {
           }}
         />
       )}
+      <footer>&copy;2026 Johan Lorentz</footer>
     </main>
   );
 }

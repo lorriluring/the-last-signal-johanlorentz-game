@@ -222,7 +222,21 @@ body::before {
 
   z-index: 1000;
 }
+footer {
+  text-align: center;
 
+  margin-top: 3rem;
+
+  padding: 1rem;
+
+  border-top: 1px solid rgba(125, 211, 252, 0.2);
+
+  color: rgba(125, 211, 252, 0.6);
+
+  font-size: 0.8rem;
+
+  letter-spacing: 2px;
+}
 @keyframes flicker {
   0%,
   100% {
