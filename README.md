@@ -1,19 +1,140 @@
-# React + Vite
+# The Last Signal
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+## Project Description
 
-Currently, two official plugins are available:
+The Last Signal is a React-based choice adventure game set in a post-apocalyptic cyberpunk world inspired by Blade Runner aesthetics.
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+The player discovers a mysterious radio transmission echoing through the ruins of a fallen city. By making choices, exploring different locations, and uncovering hidden information, the player can reach multiple endings and discover the truth behind the signal.
 
-## React Compiler
+The project was developed as part of a Frontend Development course and focuses on React fundamentals, state management, component-based architecture, and interactive storytelling.
 
-The React Compiler is enabled on this template. See [this documentation](https://react.dev/learn/react-compiler) for more information.
+---
 
-Note: This will impact Vite dev & build performances.
-You can also try [the experimental native React Compiler support in plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react/README.md#rust-react-compiler) by using `compiler: true` in the plugin options instead of using the Babel plugin.
+## Features
 
-## Expanding the ESLint configuration
+- Choice-based branching story
+- Multiple endings
+- Start screen with terminal-style introduction
+- Dynamic scene progression
+- Signal strength tracking
+- Inventory system
+- Knowledge/flag system
+- Locked story paths
+- Restart functionality
+- Responsive design
+- Blade Runner inspired terminal interface
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+---
+
+## Technologies
+
+- React
+- Vite
+- JavaScript
+- HTML
+- CSS
+- Git
+- GitHub
+
+---
+
+## Installation
+
+Clone the repository:
+
+```bash
+git clone https://github.com/lorriluring/the-last-signal-johanlorentz-game.git
+```
+
+Move into the project folder:
+
+```bash
+cd the-last-signal-johanlorentz-game
+```
+
+Install dependencies:
+
+```bash
+npm install
+```
+
+---
+
+## How to Run
+
+Start the development server:
+
+```bash
+npm run dev
+```
+
+Open the local development URL displayed in the terminal.
+
+---
+
+## How to Play
+
+- Start the game from the main menu.
+- Follow the mysterious signal through the city.
+- Make choices to explore different locations.
+- Collect items and discover knowledge.
+- Unlock hidden paths.
+- Reach one of several possible endings.
+
+---
+
+## Screenshots
+
+### Start Screen
+
+![Start Screen](screenshots/startscreen.png)
+
+### Gameplay
+
+![Gameplay](screenshots/gameplay.png)
+
+### Secret Ending Route
+
+![Secret Ending Route](screenshots/secret-ending-route.png)
+
+---
+
+## Project Structure
+
+```text
+src
+├── components
+│   ├── StartScreen.jsx
+│   ├── Scene.jsx
+│   ├── ChoiceButton.jsx
+│   ├── InventoryPanel.jsx
+│   └── EndingScreen.jsx
+│
+├── data
+│   └── scenes.js
+│
+├── App.jsx
+├── App.css
+└── index.css
+```
+
+---
+
+## Future Improvements
+
+- Additional story branches
+- More endings
+- Sound effects and ambient audio
+- Animated terminal effects
+- Save/load functionality
+- Expanded inventory system
+- Additional locations and characters
+
+---
+
+## Author
+
+Johan Lorentz
+
+GitHub:
+https://github.com/lorriluring
